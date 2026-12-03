@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0205-isomorphic-strings](https://github.com/anjanigupta23605-cyber/LeetCode/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/anjanigupta23605-cyber/LeetCode/tree/master/0242-valid-anagram) |
 | [1796-second-largest-digit-in-a-string](https://github.com/anjanigupta23605-cyber/LeetCode/tree/master/1796-second-largest-digit-in-a-string) |
+| [1957-delete-characters-to-make-fancy-string](https://github.com/anjanigupta23605-cyber/LeetCode/tree/master/1957-delete-characters-to-make-fancy-string) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/anjanigupta23605-cyber/LeetCode/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/anjanigupta23605-cyber/LeetCode/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/anjanigupta23605-cyber/LeetCode/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
