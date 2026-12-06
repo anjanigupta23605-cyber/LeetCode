@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0179-largest-number](https://github.com/anjanigupta23605-cyber/LeetCode/tree/master/0179-largest-number) |
 | [0205-isomorphic-strings](https://github.com/anjanigupta23605-cyber/LeetCode/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/anjanigupta23605-cyber/LeetCode/tree/master/0242-valid-anagram) |
+| [0796-rotate-string](https://github.com/anjanigupta23605-cyber/LeetCode/tree/master/0796-rotate-string) |
 | [1796-second-largest-digit-in-a-string](https://github.com/anjanigupta23605-cyber/LeetCode/tree/master/1796-second-largest-digit-in-a-string) |
 | [1957-delete-characters-to-make-fancy-string](https://github.com/anjanigupta23605-cyber/LeetCode/tree/master/1957-delete-characters-to-make-fancy-string) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/anjanigupta23605-cyber/LeetCode/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
@@ -335,4 +336,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/anjanigupta23605-cyber/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
+## String Matching
+|  |
+| ------- |
+| [0796-rotate-string](https://github.com/anjanigupta23605-cyber/LeetCode/tree/master/0796-rotate-string) |
 <!---LeetCode Topics End-->
