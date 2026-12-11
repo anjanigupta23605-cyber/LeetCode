@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0229-majority-element-ii](https://github.com/anjanigupta23605-cyber/LeetCode/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/anjanigupta23605-cyber/LeetCode/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/anjanigupta23605-cyber/LeetCode/tree/master/0268-missing-number) |
+| [1781-sum-of-beauty-of-all-substrings](https://github.com/anjanigupta23605-cyber/LeetCode/tree/master/1781-sum-of-beauty-of-all-substrings) |
 | [1796-second-largest-digit-in-a-string](https://github.com/anjanigupta23605-cyber/LeetCode/tree/master/1796-second-largest-digit-in-a-string) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/anjanigupta23605-cyber/LeetCode/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/anjanigupta23605-cyber/LeetCode/tree/master/3718-smallest-missing-multiple-of-k) |
@@ -38,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/anjanigupta23605-cyber/LeetCode/tree/master/0242-valid-anagram) |
 | [0796-rotate-string](https://github.com/anjanigupta23605-cyber/LeetCode/tree/master/0796-rotate-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/anjanigupta23605-cyber/LeetCode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [1781-sum-of-beauty-of-all-substrings](https://github.com/anjanigupta23605-cyber/LeetCode/tree/master/1781-sum-of-beauty-of-all-substrings) |
 | [1796-second-largest-digit-in-a-string](https://github.com/anjanigupta23605-cyber/LeetCode/tree/master/1796-second-largest-digit-in-a-string) |
 | [1957-delete-characters-to-make-fancy-string](https://github.com/anjanigupta23605-cyber/LeetCode/tree/master/1957-delete-characters-to-make-fancy-string) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/anjanigupta23605-cyber/LeetCode/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
@@ -160,6 +162,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0169-majority-element](https://github.com/anjanigupta23605-cyber/LeetCode/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/anjanigupta23605-cyber/LeetCode/tree/master/0229-majority-element-ii) |
+| [1781-sum-of-beauty-of-all-substrings](https://github.com/anjanigupta23605-cyber/LeetCode/tree/master/1781-sum-of-beauty-of-all-substrings) |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/anjanigupta23605-cyber/LeetCode/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/anjanigupta23605-cyber/LeetCode/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 ## Backtracking
